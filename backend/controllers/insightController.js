@@ -5,7 +5,7 @@ const File = require('../models/File');
 const { GoogleGenerativeAI } = require('@google/generative-ai');
 
 // Initialize Gemini API
-const genAI = new GoogleGenerativeAI("AIzaSyBFPA0Xp4nEXlVb-YEWuFCyFMNtQqkZ54Q");
+const genAI = new GoogleGenerativeAI("your api");
 
 const generateInsight = async (req, res) => {
   try {
